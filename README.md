@@ -6,7 +6,16 @@ Coding Task Lab builds reproducible coding challenges from real repositories. Ea
 
 Built for the **Innodata AI Hackathon · Coding Task Factory track**. The submission contains five tasks for [Pallets Click](https://github.com/pallets/click). A separate [MarkupSafe recipe](recipes/markupsafe/) demonstrates that a different repository can use the same package writer and grader.
 
-[Quick start](#quick-start) · [Architecture](#architecture) · [Add a repository](#add-a-repository) · [Contribute](#contribute) · [Technical blog](docs/technical-blog.md)
+[Quick start](#quick-start) · [Architecture](#architecture) · [Add a repository](#add-a-repository) · [Contribute](#contribute)
+
+<img width="3022" height="2160" alt="screencapture-127-0-0-1-8765-2026-12-06-23_27_07" src="https://github.com/user-attachments/assets/c0dc0f0a-db6a-43ad-b90e-f68972b96724" />
+<img width="3022" height="2160" alt="screencapture-127-0-0-1-8765-2026-12-06-23_26_52" src="https://github.com/user-attachments/assets/6aa1598b-4985-4b4b-9e26-2161bfd7b033" />
+<img width="3022" height="2282" alt="screencapture-127-0-0-1-8765-2026-12-06-23_26_29 (1)" src="https://github.com/user-attachments/assets/9f50f765-c86f-475f-9beb-16f477a16d45" />
+
+
+https://github.com/user-attachments/assets/bab4b26b-3e01-4447-85e4-f90647082833
+
+
 
 ## The idea in one example
 
