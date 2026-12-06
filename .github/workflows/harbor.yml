@@ -1,0 +1,35 @@
+name: Validate Harbor task packages
+
+on: [push, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  baselines:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reproduce tasks from the pinned Click clone
+        run: |
+          python factory.py baseline
+          python factory.py generate --out repro --run-log repro-run.json
+          python factory.py generate --out repro-repeat
+          diff -r repro repro-repeat
+      - name: Install pinned Harbor
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install harbor==0.25.0
+      - name: Run oracle and no-op
+        run: .venv/bin/python harbor_check.py --dataset repro
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: harbor-evidence
+          path: |
+            jobs/
+            repro-run.json

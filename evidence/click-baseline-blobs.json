@@ -1,0 +1,256 @@
+{
+  "source": "https://api.github.com/repos/pallets/click/git/trees/1d038f270701498433cb432f54db89f95f07a845?recursive=1",
+  "commit": "1d038f270701498433cb432f54db89f95f07a845",
+  "blobs": [
+    {
+      "path": "LICENSE.txt",
+      "sha": "d12a849186982399c537c5b9a8fd77bf2edd5eab",
+      "size": 1475
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "39f6b2ea4d5bd33d257e78836b4050a21c986bf8",
+      "size": 4488
+    },
+    {
+      "path": "src/click/__init__.py",
+      "sha": "1aa547c57af68954b3bcd6012873881030e53d91",
+      "size": 4473
+    },
+    {
+      "path": "src/click/_compat.py",
+      "sha": "f2726b93afe2ed69ba20d8e709c9cbd22b9d2339",
+      "size": 18693
+    },
+    {
+      "path": "src/click/_termui_impl.py",
+      "sha": "ee8225c4c29344e6c672800f97f65322d245e166",
+      "size": 27093
+    },
+    {
+      "path": "src/click/_textwrap.py",
+      "sha": "97fbee3dc6ce372600e702d38d9139bcf6a40bec",
+      "size": 1400
+    },
+    {
+      "path": "src/click/_utils.py",
+      "sha": "09fb00855e68840d18187f3de3a604e7defc37e8",
+      "size": 943
+    },
+    {
+      "path": "src/click/_winconsole.py",
+      "sha": "e56c7c6ae7ee7e577db6ace659cd58c0c652074c",
+      "size": 8465
+    },
+    {
+      "path": "src/click/core.py",
+      "sha": "57f549c7936beb8111d40bc90edd2ac74cacdd8d",
+      "size": 132105
+    },
+    {
+      "path": "src/click/decorators.py",
+      "sha": "21f4c342245fa93a7946b17d7661e0d2fa6a0c29",
+      "size": 18461
+    },
+    {
+      "path": "src/click/exceptions.py",
+      "sha": "4d782ee361442e4aafeac7e371ab12789c8a3751",
+      "size": 9954
+    },
+    {
+      "path": "src/click/formatting.py",
+      "sha": "0b64f831b5578e7262302ec9218fa498a2336794",
+      "size": 9730
+    },
+    {
+      "path": "src/click/globals.py",
+      "sha": "a2f91723d21cefdf658be327174e1f8ccdc20fcd",
+      "size": 1923
+    },
+    {
+      "path": "src/click/parser.py",
+      "sha": "1ea1f7166e4b9eac5bcb632ecd86fe0331829141",
+      "size": 19010
+    },
+    {
+      "path": "src/click/py.typed",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "src/click/shell_completion.py",
+      "sha": "8f1564c49be8e138014841d8f7cb35a34265674f",
+      "size": 20994
+    },
+    {
+      "path": "src/click/termui.py",
+      "sha": "2e98a0771ca410a7a2ed83199cf401e75cc6d41f",
+      "size": 31037
+    },
+    {
+      "path": "src/click/testing.py",
+      "sha": "f6f60b809a065e2d67de5a7ec13d9d3c51b5e760",
+      "size": 19102
+    },
+    {
+      "path": "src/click/types.py",
+      "sha": "e71c1c21e4c2e1f954ceeed228507478f138993a",
+      "size": 39927
+    },
+    {
+      "path": "src/click/utils.py",
+      "sha": "beae26f761607f0a7a617d4ce8789bf49bb99b6b",
+      "size": 20257
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha": "9440804feb3b22cb4a28f1f9eaa7f6e1fb0ce049",
+      "size": 131
+    },
+    {
+      "path": "tests/test_arguments.py",
+      "sha": "dba8fd198d1de19e8970b92249da294d11247162",
+      "size": 18846
+    },
+    {
+      "path": "tests/test_basic.py",
+      "sha": "125fac3c4429cb14887de3db62abacd7ce2fce1c",
+      "size": 20510
+    },
+    {
+      "path": "tests/test_chain.py",
+      "sha": "702eaaa3e18edae197ec563497500cfb595f8441",
+      "size": 5786
+    },
+    {
+      "path": "tests/test_command_decorators.py",
+      "sha": "5bd268c0a60be62ed5b8d667d61ac35bc4c2a6b8",
+      "size": 1880
+    },
+    {
+      "path": "tests/test_commands.py",
+      "sha": "f26529a5425293546152faff273dec5770430c91",
+      "size": 18066
+    },
+    {
+      "path": "tests/test_compat.py",
+      "sha": "0e2e424cb2a18694aed3f71126d2dec2b9618f66",
+      "size": 307
+    },
+    {
+      "path": "tests/test_context.py",
+      "sha": "e35c5325162a3d20ac8e44b8919685fa69c7f6a5",
+      "size": 23042
+    },
+    {
+      "path": "tests/test_custom_classes.py",
+      "sha": "314842bdace76c0c0a17ff34553a3d66bcfa3856",
+      "size": 3022
+    },
+    {
+      "path": "tests/test_defaults.py",
+      "sha": "31eee844b933a2532195e5f43babc1018ae65f24",
+      "size": 3413
+    },
+    {
+      "path": "tests/test_formatting.py",
+      "sha": "c79f6577fa6cf737be6112539c9df24e25062645",
+      "size": 9450
+    },
+    {
+      "path": "tests/test_imports.py",
+      "sha": "7b13f909ce68cb5c7c6ee9e6677a217fc9f4e2c5",
+      "size": 1434
+    },
+    {
+      "path": "tests/test_info_dict.py",
+      "sha": "20fe68cc139d2cbff3928659bfc3999f37d35c3f",
+      "size": 7931
+    },
+    {
+      "path": "tests/test_normalization.py",
+      "sha": "442b638f465ed78915e507eb1bbfbb549b9437ee",
+      "size": 1794
+    },
+    {
+      "path": "tests/test_options.py",
+      "sha": "359d03757a73b6528df976397602ef09e19a53c3",
+      "size": 76810
+    },
+    {
+      "path": "tests/test_parser.py",
+      "sha": "f2a3ad5931761ad0da0b4d3d8b7481bfd5f89ebb",
+      "size": 915
+    },
+    {
+      "path": "tests/test_shell_completion.py",
+      "sha": "20cff238f7c72d4999b20205c1fa0244f9934d70",
+      "size": 17941
+    },
+    {
+      "path": "tests/test_termui.py",
+      "sha": "8220431bb490035bedf3f4b3133943a5c09a4589",
+      "size": 26020
+    },
+    {
+      "path": "tests/test_testing.py",
+      "sha": "11fe29dc5d9bd1213b4dff98565ea495e8317e6f",
+      "size": 12346
+    },
+    {
+      "path": "tests/test_types.py",
+      "sha": "75434f1042bf73f1c6d20559b49f29d49b88cd18",
+      "size": 8103
+    },
+    {
+      "path": "tests/test_utils.py",
+      "sha": "1b1575657c7d5a74d7ab0fd55088f7ee4ddfae23",
+      "size": 23737
+    },
+    {
+      "path": "tests/typing/typing_aliased_group.py",
+      "sha": "404870bbe5a826194aee107976788c74cc0c4d88",
+      "size": 1192
+    },
+    {
+      "path": "tests/typing/typing_confirmation_option.py",
+      "sha": "920df25623012aa9723f3df3e5658846cc4813ea",
+      "size": 327
+    },
+    {
+      "path": "tests/typing/typing_group_kw_options.py",
+      "sha": "579132facc51c0d0a9c64597204b83149ff34132",
+      "size": 156
+    },
+    {
+      "path": "tests/typing/typing_help_option.py",
+      "sha": "6b822c13147a05f06ccef8b3c0a1c7df2a34cda0",
+      "size": 262
+    },
+    {
+      "path": "tests/typing/typing_options.py",
+      "sha": "a3eca16e5fbcc26fc21a6c93dd83d98abad27331",
+      "size": 391
+    },
+    {
+      "path": "tests/typing/typing_password_option.py",
+      "sha": "8537e6ff59ec53e94c8adaf5402f46fb646a41c8",
+      "size": 255
+    },
+    {
+      "path": "tests/typing/typing_progressbar.py",
+      "sha": "98ca1703b6c9194aab0f3926aadf8371cf876f90",
+      "size": 559
+    },
+    {
+      "path": "tests/typing/typing_simple_example.py",
+      "sha": "641937c5dc65f331de508ea7c23b11d99d479a90",
+      "size": 508
+    },
+    {
+      "path": "tests/typing/typing_version_option.py",
+      "sha": "c7203ddca3e5926e48ccbd5a1f37eb15a5cb6b01",
+      "size": 288
+    }
+  ]
+}

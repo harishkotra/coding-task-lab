@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coding Task Lab</title>
+  <link rel="stylesheet" href="/showcase.css">
+  <script src="/showcase.js" type="module"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <p class="eyebrow">Coding Task Lab · Innodata Track 1</p>
+      <h1>Can your coding test catch a believable mistake?</h1>
+      <p class="lead">Make a task for a coding AI. Build the right answer. Check that a believable wrong answer fails.</p>
+      <a class="button" href="#example">See the example ↓</a>
+      <a class="secondary" href="/workspace">Run the lab ↗</a>
+    </header>
+
+    <section id="example" aria-labelledby="example-title">
+      <p class="eyebrow">01 · Click</p>
+      <h2 id="example-title">Same input. Two rules.</h2>
+      <p>Both tasks get <code>--mode DEPLOY</code>. The alias points to a different choice from the normal <code>deploy</code> value.</p>
+      <div class="comparison">
+        <div class="card">
+          <h3>Task A: keep the real name</h3>
+          <p class="answer">Accept it: <code>deploy</code></p>
+        </div>
+        <div class="card">
+          <h3>Task B: reject a conflict</h3>
+          <p class="answer">Reject it: <code>invalid value</code></p>
+        </div>
+      </div>
+      <p class="takeaway">Put Task A’s answer into Task B. Only the conflict check fails. <strong id="click-score"></strong></p>
+    </section>
+
+    <section id="portability" aria-labelledby="portable-title">
+      <p class="eyebrow">02 · MarkupSafe</p>
+      <h2 id="portable-title">Different repo. Same grader.</h2>
+      <p>This task joins plain text and existing HTML formatting. The shortcut treats everything as plain text, so a bold label displays its tags instead of staying bold.</p>
+      <div class="comparison">
+        <div class="card">
+          <h3>Right answer</h3>
+          <p class="answer"><strong>OK</strong> done</p>
+        </div>
+        <div class="card">
+          <h3>Believable mistake</h3>
+          <p class="answer">&lt;b&gt;OK&lt;/b&gt; done</p>
+        </div>
+      </div>
+      <p class="takeaway">The grader catches the formatting loss. <strong id="portable-score"></strong></p>
+    </section>
+
+    <section id="results" aria-labelledby="results-title">
+      <p class="eyebrow">03 · Results</p>
+      <h2 id="results-title">What we actually tested</h2>
+      <p id="proof" role="status">Loading recorded results…</p>
+      <p>The same task packager and grader work on both repositories. Each repo still needs a recipe: a pinned commit, a feature rule, a reference change, and test cases.</p>
+      <details>
+        <summary>Run the second-repo demo</summary>
+        <pre><code>.venv/bin/python portable.py recipes/markupsafe \
+  --check output/portable/markupsafe-replay.json</code></pre>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

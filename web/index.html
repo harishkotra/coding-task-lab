@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Coding Task Lab · Workspace</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">[<b>×</b>]</span><span>Coding Task<br><strong>Lab</strong></span></a>
+      <nav aria-label="Workspace">
+        <a data-page="overview" href="#overview"><span aria-hidden="true">◫</span> Overview</a>
+        <a data-page="tasks" href="#tasks"><span aria-hidden="true">▤</span> Task library</a>
+        <a data-page="runs" href="#runs"><span aria-hidden="true">◷</span> Run history</a>
+        <a data-page="guide" href="#guide"><span aria-hidden="true">◈</span> Methodology</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="environment"><i aria-hidden="true"></i><span>Local workspace</span></div>
+        <a href="https://github.com/pallets/click" class="upstream">Pallets Click <span aria-hidden="true">↗</span></a>
+      </div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>Workspace</span><span aria-hidden="true">/</span><strong id="breadcrumb">Overview</strong></div>
+        <div class="actions">
+          <a id="export" class="button secondary" hidden><span aria-hidden="true">↓</span> Export run</a>
+          <button id="new-run" class="button primary" disabled><span aria-hidden="true">+</span> New run</button>
+        </div>
+      </header>
+      <div id="view" class="content"><p role="status">Loading workspace…</p></div>
+    </main>
+  </div>
+  <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
+  <dialog id="run-dialog" aria-labelledby="run-title">
+    <form id="run-form">
+      <div class="dialog-head"><div><h2 id="run-title">New evaluation run</h2><p>Generate five coding tasks from pinned Click source.</p></div><button type="button" class="icon-button" data-close="run-dialog" aria-label="Close">×</button></div>
+      <div class="form-fields">
+        <label for="seed">Seed</label>
+        <input id="seed" name="seed" type="number" min="0" max="999999999" step="1" value="43" required autofocus aria-describedby="seed-help">
+        <p id="seed-help">Reuse a seed to reproduce exactly the same task packages.</p>
+        <label for="mode">Validation mode</label>
+        <select id="mode" name="mode" aria-describedby="mode-help">
+          <option value="local">Local verifier</option>
+          <option value="harbor">Harbor containers</option>
+          <option value="benchmark">Harbor and model benchmark</option>
+        </select>
+        <p id="mode-help"></p>
+        <p id="form-error" class="error" role="alert" hidden></p>
+      </div>
+      <div class="dialog-actions"><button type="button" class="button secondary" data-close="run-dialog">Cancel</button><button id="start-run" type="submit" class="button primary">Start evaluation</button></div>
+    </form>
+  </dialog>
+  <dialog id="task-dialog" class="task-dialog" aria-labelledby="task-title">
+    <div class="dialog-head"><div><p id="task-family" class="family"></p><h2 id="task-title">Task details</h2></div><button type="button" class="icon-button" data-close="task-dialog" aria-label="Close">×</button></div>
+    <div class="detail-nav" aria-label="Task sections">
+      <button type="button" data-detail="contract" aria-pressed="true">Contract</button>
+      <button type="button" data-detail="evidence" aria-pressed="false">Evidence</button>
+      <button type="button" data-detail="package" aria-pressed="false">Package</button>
+    </div>
+    <div id="detail-content" class="detail-content"></div>
+    <div class="dialog-actions"><a id="task-export" class="button secondary" href="#">Download task package ↓</a></div>
+  </dialog>
+</body>
+</html>

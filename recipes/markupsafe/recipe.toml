@@ -1,0 +1,21 @@
+repo = "pallets/markupsafe"
+commit = "297fc8e356e6836a62087949245d09a28e9f1b13"
+license = "BSD-3-Clause"
+slug = "join-escaped"
+source_file = "src/markupsafe/__init__.py"
+insert_before = "def escape_silent("
+feature_tests = [
+    "test_escapes_ordinary_text",
+    "test_preserves_existing_markup",
+    "test_escapes_plain_separator",
+    "test_preserves_markup_separator",
+    "test_empty_input_is_markup",
+]
+regression_tests = [
+    "tests/test_markupsafe.py::test_escaping[markupsafe._native]",
+    "tests/test_markupsafe.py::test_escape_return_type[markupsafe._native]",
+]
+
+[wrong_patch]
+before = "return escape(separator).join(values)"
+after = "return escape(separator).join(str(value) for value in values)"
